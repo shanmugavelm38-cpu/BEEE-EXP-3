@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | UMAS KARTHICK S | **Reg. No.:** | 26008603 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 2-12-2026 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
@@ -47,7 +47,9 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-*[ Insert the direct connection circuit diagram here ]*
+<img width="1194" height="637" alt="image" src="https://github.com/user-attachments/assets/5963c2b8-d30d-4f25-af6c-6f2ee544e4df" />
+
+
 
 **Figure 1:** Staircase wiring – direct connection
 
